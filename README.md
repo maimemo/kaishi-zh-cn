@@ -4,6 +4,8 @@
 
 下载地址：<https://github.com/maimemo/kaishi-zh-cn/releases>，文件名：Kaishi 1.5k zh-CN.apkg
 
+你也可以在墨墨记忆卡上使用该牌组：<https://www.markji.com/deck/68cba32869028d7244ed67fb>
+
 ## 主要特点
 
 原牌组有以下特点：
